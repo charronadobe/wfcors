@@ -16,6 +16,7 @@
 /* eslint-env node */
 /* global globalThis */
 /* eslint-disable no-underscore-dangle -- I/O Runtime passes the raw request as __ow_* params. */
+alert('This is a Workfront proxy action. It is not intended to be invoked directly.');
 const ALLOWED_METHODS = 'GET, POST, PUT, OPTIONS';
 const ALLOWED_HEADERS = 'Authorization, Content-Type';
 const API_PATH = /^\/attask\/api\/v\d+\.\d+\//;
